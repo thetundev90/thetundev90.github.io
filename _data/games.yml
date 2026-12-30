@@ -30,11 +30,12 @@
     - An endless game that gets harder as you go
     - 30 puzzles to solve
     - A new puzzle every day
+    - Free to play, with ads and optional purchases
   shots:
     - The claw lowering a frog and a cat onto a pile of plushies
     - Puzzle 26, with five tickets left to play
     - The Clawgic start screen
-  privacy: none
+  privacy: ads
 - slug: maze-mind
   name: Maze Mind
   line: The hounds are learning how you turn.
@@ -47,11 +48,12 @@
     - Mazes that get trickier night by night
     - A shadow you can send down the route they expect
     - A report on your own habits
+    - Free to play, with ads and optional purchases
   shots:
     - The fox running through the maze while two hounds close in
     - The fox slipping past a hound
     - The Maze Mind start screen, with the fox and two hounds under a full moon
-  privacy: none
+  privacy: ads
 - slug: echo-jump
   name: Echo Jump
   line: Your last try helps your next one.
@@ -64,11 +66,12 @@
     - 20 levels across four canyon worlds
     - A star to find in every level
     - One new idea at a time, with hints if you get stuck
+    - Free to play, with ads and optional purchases
   shots:
     - Level 5, with the bell jumping off its echo above a pit of spikes
     - Level 6, where two echoes hold the doors open
     - Level 13, where an echo blocks a red beam
-  privacy: none
+  privacy: ads
 - slug: rule-runner
   name: Rule Runner
   line: Think fast. The rule won't stay put.
@@ -81,9 +84,9 @@
     - 25 kinds of rules
     - A daily route that is the same for everyone
     - Outfits to unlock with the gold stamps you collect
-    - No ads
+    - Free to play, with ads and optional purchases
   shots:
     - 'The rule is "Smaller than 6", with stamps 4, 6 and 9 ahead'
     - 'The rule is "Red, but not a star"'
     - 'The rule is "The middle number", with stamps 5, 6 and 3 ahead'
-  privacy: none
+  privacy: ads
