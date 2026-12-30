@@ -1,0 +1,7 @@
+# The support address shown on every page. Change it here and nowhere else.
+support_email: games@mail.codeinterview.dev
+
+title: Five thinking games
+description: Pulse Chain, Clawgic, Maze Mind, Echo Jump and Rule Runner. Five thinking games for iPhone.
+url: https://thetundev90.github.io
+exclude: [README.md, tools]

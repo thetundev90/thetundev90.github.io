@@ -1,0 +1,5 @@
+{%- if include.g.slug == "pulse-chain" -%}
+<svg class="who" viewBox="0 0 100 100" role="img" aria-label="{{ include.g.alt }}"><g stroke="#2a1238" stroke-width="2.500" stroke-linejoin="round" fill="#fffdf6"><path d="M38 18L50 2l12 16z"/><path d="M82 38l16 12-16 12z"/><path d="M38 82l12 16 12-16z"/><path d="M18 38L2 50l16 12z"/></g><circle cx="50" cy="50" r="36" fill="#ff6f5e"/><ellipse cx="50" cy="63" rx="24.500" ry="19.800" fill="#fff" opacity=".42"/><g fill="#fff"><circle cx="35" cy="30" r="8.300"/><circle cx="65" cy="30" r="8.300"/></g><g fill="#2a1238"><circle cx="35" cy="30.500" r="4.300"/><circle cx="65" cy="30.500" r="4.300"/></g><text x="50" y="76" text-anchor="middle">1</text></svg>
+{%- else -%}
+<img class="who" src="/assets/img/{{ include.g.slug }}.webp" alt="{{ include.g.alt }}">
+{%- endif -%}

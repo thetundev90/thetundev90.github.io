@@ -1,0 +1,24 @@
+{%- assign g = site.data.games | where: "slug", page.game | first -%}
+{%- if g and page.layout == "privacy" %}{% assign title = g.name | append: " privacy policy" %}{% elsif g %}{% assign title = g.name %}{% else %}{% assign title = page.title | default: site.title %}{% endif -%}
+{%- if g %}{% assign about = g.pitch %}{% else %}{% assign about = site.description %}{% endif -%}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{ title }}</title>
+<meta name="description" content="{{ about | escape }}">
+<meta property="og:title" content="{{ title }}">
+<meta property="og:description" content="{{ about | escape }}">
+<meta property="og:image" content="{{ site.url }}/assets/img/{{ g.slug | default: 'pulse-chain' }}-icon.png">
+<link rel="icon" href="/assets/img/{{ g.slug | default: 'pulse-chain' }}-icon.png">
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body{% if g %} class="{{ g.slug }}"{% endif %}>
+{{ content }}
+<footer class="foot">
+  <p>Questions or a bug? Write to <a href="mailto:{{ site.support_email }}">{{ site.support_email }}</a>.</p>
+  <nav aria-label="Site"><a href="/">All games</a><a href="/support/">Support</a>{% if g %}<a href="/{{ g.slug }}/privacy/">{{ g.name }} privacy</a>{% else %}<a href="/support/#privacy">Privacy</a>{% endif %}</nav>
+</footer>
+</body>
+</html>

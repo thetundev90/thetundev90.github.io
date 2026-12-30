@@ -1,0 +1,28 @@
+---
+layout: default
+---
+<header class="top">
+  <h1>Five games that make you think twice</h1>
+  <p>Each one takes a minute to learn and a while to outsmart. They are on their way to iPhone.</p>
+</header>
+<main>
+  <div class="lineup">
+    {%- for g in site.data.games %}
+    <a class="panel {{ g.slug }}" href="/{{ g.slug }}/">
+      <span class="scene">{% include character.html g=g %}</span>
+      <span class="ground"><strong class="wordmark">{{ g.name }}</strong><span>{{ g.line }}</span></span>
+    </a>
+    {%- endfor %}
+  </div>
+  <section class="try" aria-labelledby="try-title">
+    <div>
+      <h2 id="try-title">Try three boards of Pulse Chain</h2>
+      <p>Tap a puffer until it bursts. Its spines fly out and take 1 off the first thing they hit. Clear the board before you run out of taps.</p>
+      <p id="status" role="status">The board needs JavaScript, which is turned off in this browser.</p>
+      <button id="restart" type="button" hidden>Start this board again</button>
+    </div>
+    <div class="pool"><div id="board"></div></div>
+  </section>
+</main>
+<script src="/assets/engine.js"></script>
+<script src="/assets/try.js"></script>

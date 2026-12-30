@@ -1,0 +1,31 @@
+---
+layout: default
+---
+{%- assign g = site.data.games | where: "slug", page.game | first -%}
+<main>
+  <header class="hero">
+    <a class="back" href="/">All games</a>
+    <div class="intro">
+      <h1 class="wordmark">{{ g.name }}</h1>
+      <p>{{ g.pitch }}</p>
+    </div>
+    <div class="scene">{% include character.html g=g %}</div>
+  </header>
+  <div class="ground">
+    <div class="shots" tabindex="0" role="group" aria-label="Pictures from {{ g.name }}">
+      {%- for s in g.shots %}
+      <img src="/assets/img/{{ g.slug }}-{{ forloop.index }}.webp" width="603" height="1311" alt="{{ s | escape }}">
+      {%- endfor %}
+    </div>
+    <div class="about">
+      <div>{% for p in g.how %}<p>{{ p }}</p>{% endfor %}</div>
+      <ul>{% for f in g.facts %}<li>{{ f }}</li>{% endfor %}</ul>
+    </div>
+    <p class="soon">{{ g.name }} is coming to iPhone. It isn't on the App Store yet.</p>
+  </div>
+  <nav class="others" aria-label="The other games">
+    {%- for o in site.data.games %}{% unless o.slug == g.slug %}
+    <a class="{{ o.slug }}" href="/{{ o.slug }}/"><img src="/assets/img/{{ o.slug }}-icon.png" width="72" height="72" alt=""><span class="wordmark">{{ o.name }}</span></a>
+    {%- endunless %}{% endfor %}
+  </nav>
+</main>
