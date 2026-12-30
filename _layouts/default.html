@@ -1,4 +1,5 @@
-{%- assign g = site.data.games | where: "slug", page.game | first -%}
+{%- comment %}GitHub's Jekyll matches every game when page.game is missing, so check it first.{% endcomment -%}
+{%- if page.game %}{% assign g = site.data.games | where: "slug", page.game | first %}{% endif -%}
 {%- if g and page.layout == "privacy" %}{% assign title = g.name | append: " privacy policy" %}{% elsif g %}{% assign title = g.name %}{% else %}{% assign title = page.title | default: site.title %}{% endif -%}
 {%- if g %}{% assign about = g.pitch %}{% else %}{% assign about = site.description %}{% endif -%}
 <!DOCTYPE html>
