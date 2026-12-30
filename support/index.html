@@ -1,0 +1,19 @@
+---
+layout: default
+title: Support
+---
+<main class="page">
+  <a class="back" href="/">All games</a>
+  <h1>Support</h1>
+  <p>Write to <a href="mailto:{{ site.support_email }}">{{ site.support_email }}</a> for help with a game or a purchase, or to report an ad. Say which game it is and which iPhone you have. A screenshot helps too.</p>
+  <h2 id="refunds">Refunds</h2>
+  <p>Apple handles every purchase. Ask for a refund on <a href="https://reportaproblem.apple.com">Apple's refund page</a>.</p>
+  <h2 id="progress">Lost progress</h2>
+  <p>Progress is stored on your iPhone, so deleting a game deletes its progress. In Pulse Chain, Restore purchases at the bottom of the shop turns full-screen ads off again if you bought the Starter pack. Credits can't be restored.</p>
+  <h2 id="privacy">Privacy policies</h2>
+  <ul>
+    {%- for g in site.data.games %}
+    <li><a href="/{{ g.slug }}/privacy/">{{ g.name }}</a></li>
+    {%- endfor %}
+  </ul>
+</main>

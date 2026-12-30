@@ -1,0 +1,89 @@
+# Everything the site says about each game. The order here is the order on the home page.
+# "slug" is the web address: /pulse-chain/. The App Store will point at these addresses, so don't change one after release.
+- slug: pulse-chain
+  name: Pulse Chain
+  line: Pop one puffer. Clear the reef.
+  pitch: Tap a puffer until it bursts and its spines fly off, setting off whatever they hit. Your taps are limited, so the order matters.
+  alt: A round red pufferfish with four white spines and the number 1 on its belly
+  how:
+    - The number on a puffer is how many hits it takes to burst. One well-chosen tap can empty half the board.
+    - Clams can't be tapped, only hit. Urchins shoot through everything in their row and column.
+  facts:
+    - 40 free levels, and 20 expert ones to unlock
+    - A new daily board, with three tries
+    - Rush, where the reef keeps filling up
+    - Free to play, with ads and optional purchases
+  shots:
+    - Level 18, with puffers and clams waiting to be set off
+    - The level list, with stars for each cleared level
+    - A round of Rush, with puffers scattered over the board
+  privacy: ads
+- slug: clawgic
+  name: Clawgic
+  line: Stack the plushies. Play the right ticket.
+  pitch: Steer the claw, drop the plushies, then play a ticket like "Cats" or "Blue or bears, not both". Every touching group that fits is cleared.
+  alt: A red plush cat held in a white and yellow arcade claw
+  how:
+    - Each ticket is a small piece of logic. The same pile can be a mess for one ticket and a jackpot for the next.
+    - In the puzzles you get a full machine and a handful of tickets. Play them in the right order to empty it.
+  facts:
+    - An endless game that gets harder as you go
+    - 30 puzzles to solve
+    - A new puzzle every day
+  shots:
+    - The claw lowering a frog and a cat onto a pile of plushies
+    - Puzzle 26, with five tickets left to play
+    - The Clawgic start screen
+  privacy: none
+- slug: maze-mind
+  name: Maze Mind
+  line: The hounds are learning how you turn.
+  pitch: You are a fox gathering moonberries in a hedge maze. The hounds study your habits and run to where they expect you. Build a habit, then break it.
+  alt: An orange fox with a white-tipped tail, looking straight at you
+  how:
+    - Paw prints show where the pack thinks you will go. Turn the other way when they are sure and they get lost for a moment.
+    - After each night you see what the pack worked out about you. It may be more than you expected.
+  facts:
+    - Mazes that get trickier night by night
+    - A shadow you can send down the route they expect
+    - A report on your own habits
+  shots:
+    - The fox running through the maze while two hounds close in
+    - The fox slipping past a hound
+    - The Maze Mind start screen, with the fox and two hounds under a full moon
+  privacy: none
+- slug: echo-jump
+  name: Echo Jump
+  line: Your last try helps your next one.
+  pitch: Save an attempt and it replays beside you as an echo. It can hold a door, block a beam or be the step you couldn't reach.
+  alt: A small yellow bell standing on top of a pale sleeping bell
+  how:
+    - A pit too wide to jump? Leap, freeze an echo in mid-air, then use yourself as the stepping stone.
+    - Every echo replays at once, so the hard levels are a plan for several of you.
+  facts:
+    - 20 levels across four canyon worlds
+    - A star to find in every level
+    - One new idea at a time, with hints if you get stuck
+  shots:
+    - Level 5, with the bell jumping off its echo above a pit of spikes
+    - Level 6, where two echoes hold the doors open
+    - Level 13, where an echo blocks a red beam
+  privacy: none
+- slug: rule-runner
+  name: Rule Runner
+  line: Think fast. The rule won't stay put.
+  pitch: You are a parcel with legs, and the mail won't wait. Three stamps block the belt and only one fits the rule. Then the rule changes.
+  alt: A cardboard parcel with a face, arms, red shoes and a blue postal cap
+  how:
+    - It starts with "Yellow stamps" and works up to "Red, but not a star" and "The middle number", at a run.
+    - Swipe to change lanes, jump and duck. Tap to dash when you're sure.
+  facts:
+    - 25 kinds of rules
+    - A daily route that is the same for everyone
+    - Outfits to unlock with the gold stamps you collect
+    - No ads
+  shots:
+    - 'The rule is "Smaller than 6", with stamps 4, 6 and 9 ahead'
+    - 'The rule is "Red, but not a star"'
+    - 'The rule is "The middle number", with stamps 5, 6 and 3 ahead'
+  privacy: none
