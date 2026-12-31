@@ -7,12 +7,12 @@ layout: default
 </header>
 <main>
   <div class="lineup">
-    {%- for g in site.data.games %}
+    {%- for g in site.data.games %}{% unless g.upcoming %}
     <a class="panel {{ g.slug }}" href="/{{ g.slug }}/">
       <span class="scene">{% include character.html g=g %}</span>
       <span class="ground"><strong class="wordmark">{{ g.name }}</strong><span>{{ g.line }}</span></span>
     </a>
-    {%- endfor %}
+    {%- endunless %}{% endfor %}
   </div>
   <section class="try" aria-labelledby="try-title">
     <div>

@@ -24,7 +24,7 @@ layout: default
     <p class="soon">{{ g.name }} is coming to iPhone. It isn't on the App Store yet.</p>
   </div>
   <nav class="others" aria-label="The other games">
-    {%- for o in site.data.games %}{% unless o.slug == g.slug %}
+    {%- for o in site.data.games %}{% unless o.slug == g.slug or o.upcoming %}
     <a class="{{ o.slug }}" href="/{{ o.slug }}/"><img src="/assets/img/{{ o.slug }}-icon.png" width="72" height="72" alt=""><span class="wordmark">{{ o.name }}</span></a>
     {%- endunless %}{% endfor %}
   </nav>
