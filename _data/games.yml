@@ -111,6 +111,25 @@
     - The points at the end of a game, with a code to send to a friend
   privacy: ads
   upcoming: true
+- slug: krill-switch
+  name: Krill Switch
+  line: Snap the colours out. Bring the reef back.
+  pitch: You are a pistol shrimp with a red, a yellow and a blue snap. Take the colours out of the canned creatures and every match swims free at once.
+  alt: A pink pistol shrimp with one enormous red claw
+  how:
+    - A snap takes its colour out of a creature, or puts it in if it wasn't there. Orange is red and yellow, so it needs both.
+    - Free one creature and every other one wearing exactly that colour goes with it. Get them to match first, then snap once.
+  facts:
+    - 12 levels in three worlds, each with a boss
+    - Lamp gates, tethered creatures and a trench where you play from memory
+    - An Endless swim that gets harder as you go
+    - Free to play, with ads and optional purchases
+  shots:
+    - The shrimp snapping red out of a pufferfish, with a green one and a yellow can still to go
+    - A huge anglerfish with three coloured hatches on its side
+    - A gate with three lamps, and the colour each one must become
+  privacy: ads
+  upcoming: true
 - slug: small-goes-far
   name: Small Goes Far
   line: The bigger it gets, the less far it goes.
