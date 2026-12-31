@@ -4,6 +4,7 @@
 @font-face{font-family:Chango;src:url(fonts/chango.woff2) format("woff2");font-display:swap}
 @font-face{font-family:"Londrina Solid";font-weight:900;src:url(fonts/londrina-solid.woff2) format("woff2");font-display:swap}
 @font-face{font-family:"Lilita One";src:url(fonts/lilita-one.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Shrikhand;src:url(fonts/shrikhand.woff2) format("woff2");font-display:swap}
 
 /* Each game brings its own colours, lettering and ground. --edge is the strip where sky meets ground. */
 :root{--ink:#24133a;--edge-h:26px}
@@ -13,6 +14,7 @@
 .echo-jump{--sky:#d5f2c6;--ground:#b02f5b;--text:#3a0d25;--face:"Bagel Fat One";--weight:400;--size:1;--edge:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 90 26'%3E%3Cpath d='M0 8h90v18H0z' fill='%23b02f5b'/%3E%3Cpath d='M0 6h90v10q-8 8-15 0t-15 1-15 1-15-2-15 1-15-1z' fill='%23ff8f5e'/%3E%3C/svg%3E") 0 0/90px 100%}
 .rule-runner{--sky:#59c3d3;--ground:#5a469c;--text:#17265c;--face:Grandstander;--weight:900;--size:1;--edge:repeating-linear-gradient(115deg,#e5382c 0 14px,#fff 14px 24px,#2360d6 24px 38px,#fff 38px 48px) 0 100%/100% 12px no-repeat}
 .harbour-row{--sky:#ffc52f;--ground:#0b5563;--text:#0c3a45;--face:"Lilita One";--weight:400;--size:.95;--edge:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 26' preserveAspectRatio='none'%3E%3Cpath d='M0 14q30-26 60 0t60 0v12H0z' fill='%230b5563'/%3E%3C/svg%3E") 0 0/120px 100%}
+.krill-switch{--sky:#7fdcd9;--ground:#1b4460;--text:#14304a;--face:Shrikhand;--weight:400;--size:.95;--edge:linear-gradient(#f3cf8e 0 0) 0 100%/100% 14px no-repeat}
 
 *{box-sizing:border-box;min-width:0}
 html{-webkit-text-size-adjust:100%}
