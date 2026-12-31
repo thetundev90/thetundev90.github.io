@@ -1,4 +1,5 @@
 # Everything the site says about each game. The order here is the order on the home page.
+# "upcoming: true" keeps a game off the home page and the other games' pages. Its own pages work, and its privacy policy is listed under Support.
 # "slug" is the web address: /pulse-chain/. The App Store will point at these addresses, so don't change one after release.
 - slug: pulse-chain
   name: Pulse Chain
@@ -90,3 +91,23 @@
     - 'The rule is "Red, but not a star"'
     - 'The rule is "The middle number", with stamps 5, 6 and 3 ahead'
   privacy: ads
+- slug: harbour-row
+  name: Harbour Row
+  line: One set of dice. Everyone wants the same one.
+  pitch: Take a die, sail around the harbour and build rows of houses. Everyone picks from the same dice, so take the one you need, or the one they need.
+  alt: A little boat with a red sail
+  how:
+    - Neighbouring houses make a row, and every house you add to it is worth more than the last. Small houses can be taken, so add a floor to keep them safe.
+    - The die nobody takes stays for the next round with a coin on it. A coin makes any die one more or one less.
+  facts:
+    - One to three computer rivals, from calm to master
+    - Two to four friends passing one phone
+    - A new harbour every day, the same for everyone
+    - A code that lets a friend play your dice and beat your score
+    - Free to play, with ads and optional purchases
+  shots:
+    - Choosing a die that completes a row of four red houses
+    - Four friends in the last rounds of a full harbour
+    - The points at the end of a game, with a code to send to a friend
+  privacy: ads
+  upcoming: true
