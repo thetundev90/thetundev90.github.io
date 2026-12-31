@@ -111,3 +111,23 @@
     - The points at the end of a game, with a code to send to a friend
   privacy: ads
   upcoming: true
+- slug: small-goes-far
+  name: Small Goes Far
+  line: The bigger it gets, the less far it goes.
+  pitch: Join two matching things to make a bigger one. A peg slides three squares, but a door stays where you made it. Plan every join, and mend a storm-battered bay.
+  alt: A puffin in a yellow rain hat and a tool belt
+  how:
+    - Every move is a join, and the result stays where you drop it. Work backwards from the yellow square to find what has to arrive last.
+    - Biscuit the cat hops into whichever square you just emptied. That can block your plan, or be part of it.
+  facts:
+    - 24 puzzles in four places, each with a new idea
+    - A new puzzle every day, the same for everyone
+    - Paint every part you mend in the colour you like
+    - No timer, and undo is always free
+    - Free to play, with ads and optional purchases
+  shots:
+    - A puzzle with wooden and glass pieces, and the squares a glass bead can reach
+    - The tearoom, mended and painted, with a striped awning
+    - The lighthouse at night with its great lamp turning
+  privacy: ads
+  upcoming: true
