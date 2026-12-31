@@ -150,3 +150,23 @@
     - The lighthouse at night with its great lamp turning
   privacy: ads
   upcoming: true
+- slug: purloop
+  name: Purloop
+  line: The moths had lunch. You have five balls of wool.
+  pitch: A sheep knitted a scarf from a small loop of cards, and moths ate some of the stitches. Work out which cards made it, and in which order. There is a new scarf every day.
+  alt: A smiling sheep in a bobble hat, knitting
+  how:
+    - Each card turns one row into the next. Some slide or flip the stitches, others swap the yarns. Fill the loop, press Knit and see how far the scarf gets before it snags.
+    - Every scarf you finish becomes a patch in a blanket that grows all season. Four weeks a year are events, each with a charm to earn.
+  facts:
+    - A new scarf every day, the same for everyone
+    - Exactly one answer each time, so you never have to guess
+    - A new look and a new card every season
+    - Unlimited practice at three levels
+    - Free to play, with ads and optional purchases
+  shots:
+    - A winter scarf with two of its three cards found
+    - A summer scarf, finished, and a happy sheep in a straw hat
+    - A winter blanket made of many small knitted patches
+  privacy: ads
+  upcoming: true
